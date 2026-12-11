@@ -3,12 +3,12 @@ additionalProperties:
   key: edgeever-custom
   versions:
     - latest
-    - 2.40.0
     - 2.43.0
     - 2.45.0
     - 2.46.0
     - 2.47.0
     - 2.49.0
+    - 2.52.0
   name: EdgeEver-custom
   tags:
     - Tool

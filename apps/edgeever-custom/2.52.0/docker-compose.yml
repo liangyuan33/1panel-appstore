@@ -1,6 +1,6 @@
 services:
   edgeever:
-    image: ghcr.io/tianma-if/edgeever:v2.40.0
+    image: ghcr.io/tianma-if/edgeever:v2.52.0
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     init: true
