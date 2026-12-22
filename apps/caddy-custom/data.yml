@@ -7,6 +7,7 @@ additionalProperties:
   key: caddy-custom
   versions:
     - latest
+    - 2.11.9
   name: Caddy-custom
   tags:
     - Tool
