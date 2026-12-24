@@ -1,0 +1,29 @@
+services:
+  caddy-custom:
+    container_name: ${CONTAINER_NAME}
+    image: liangyuan3/caddy:latest
+    restart: always
+    labels:
+      createdBy: Apps
+    environment:
+      CLOUDFLARE_API_TOKEN: ${CLOUDFLARE_API_TOKEN}
+    deploy:
+      resources:
+        limits:
+          cpus: ${CPUS}
+          memory: ${MEMORY_LIMIT}
+    ports:
+      - ${HOST_IP}:80:80
+      - ${HOST_IP}:443:443
+      - ${HOST_IP}:443:443/udp
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./data/srv:/srv
+      - ./data/data:/data
+      - ./data/config:/config
+    networks:
+      - ipv6
+
+networks:
+  ipv6:
+    external: true
